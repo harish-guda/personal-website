@@ -40,3 +40,6 @@ footnotereturnlinkcontents = "↩"
 [params]
     description = "Personal Webpage"
     footer = "&copy; [Harish Guda](https://harishguda.me/about)"
+    
+[markup.goldmark.renderer]
+    unsafe = true
