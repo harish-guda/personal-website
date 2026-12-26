@@ -8,7 +8,7 @@ output: html_document
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 ```
-2026 has been a joyous year on so many counts, where I had some truly wonderful moments. On a professional level, it was a rewarding year: a few successes, and several learning experiences. On a personal level, I met incredible people and made great friends who had a deep impact on me. I built some new habits that I hope will stay with me for a long time. I am so excited to recap this year that I am writing this post ahead of New Year's Eve. 
+2026 has been a joyous year on so many counts, where I had some truly wonderful moments. On a professional level, it was a rewarding year: a few successes, and several learning experiences. On a personal level, I met incredible people and made great friends who had a deep impact on me. I built some new habits that I hope will stay with me for a long time. I had a little spare time during the holiday weeks; so, I am writing this post ahead of New Year's Eve. 
 
 As in every year, I divide this post into three parts: 
 
@@ -24,7 +24,7 @@ As in every year, I divide this post into three parts:
 
 - **Research**: I had a few positives in my research in 2026: 
 
-  - My paper on **Algorithmic Pricing and Learning Interference** got a "Minor Revision" at a prominent journal. I am so excited to take this paper to completion. It was a project where I learnt so many new techniques in analyzing dynamic games of incomplete information, some nuanced analyses of linear equilibria in dynamic oligopolies, and just Bayesian games in general. 
+  - My paper on **Algorithmic Pricing and Learning Interference** got a "Minor Revision" at a prominent journal. It was a project where I learnt so many new techniques in analyzing dynamic games of incomplete information, some nuanced analyses of linear equilibria in dynamic oligopolies, and just Bayesian games in general. 
 
   - My paper on **Experimentation at Shein** was invited for presentation at the MSOM "SIG" Conference at Harvard (HBS) this year along with an invitation to revise the paper for submission to the journal. This paper borrows really cool methods in Gaussian Processes to model new product development involving learning spillovers. We were surprised to see that there was no analytical characterization of a relatively important optimization problem. 
   
@@ -69,7 +69,7 @@ I expect to race a lot less in the future years (perhaps, 2-3 races, and no less
 
 - **Personal Finance**: I became a homeowner -- a pretty big "adulting" move! It's been a joy creating and decorating a little space and calling it my own. 
  
-
+ 
 # What Did Not Go Well in 2026? 
 
 ## Work
@@ -78,7 +78,7 @@ I expect to race a lot less in the future years (perhaps, 2-3 races, and no less
 
 - **Teaching**: I was a little disappointed (in myself) to not create a new case-study for my core Operations & SCM course. Several recent incidents crossed my mind (e.g., estimating the cost of the recent FAA groundstop, the Strait of Hormuz disruption, etc.), but I failed to write something satisfactory. 
 
-- **Learning**: Somehow, I felt that there were so many courses/lectures/seminars that I missed out on. Some of them were poor planning on my part, and some of them were just unfortunate misses. I must be more diligent with my planning in the future.  
+- **Learning**: Somehow, I felt that there were so many courses/lectures/seminars that I missed attending this year. Some of them were poor planning on my part, and some of them were just unfortunate misses. I must be more diligent with my planning in the future.  
 
 
 ## Personal
@@ -95,9 +95,9 @@ I expect to race a lot less in the future years (perhaps, 2-3 races, and no less
 
 - **Research**: My big target this year is to not start anything new until I have fully flushed out my pipeline of projects. Managing a portfolio of projects, each at a different point in its lifecycle, has not been easy. 
 
-  I have more clarity on my own preferences: what kinds of research questions, methods, analyses, papers, etc. make me happy. I need to *ruthlessly* prioritize the parts of my work that give me so much joy. Borrowing the words of my colleague, I need to *practice at the top of my license*. 
+  I have a little more clarity on my own preferences: what kinds of research questions, methods, analyses, papers, etc. make me happy. I need to *ruthlessly* prioritize the parts of my work that give me so much joy. Borrowing the words of my colleague, I need to *practice at the top of my license*. 
 
-- **Learning**: Dedicate more of my mornings to listen to lectures, seminars, and just spend on learning. I plan to wake up earlier in the mornings to actively allow for this to occur. 
+- **Learning**: Dedicate more of my mornings to listen to lectures, seminars, and just spend time on learning. I plan to wake up earlier in the mornings to actively accommodate these learning sessions. 
 
 
 ## Personal
@@ -111,6 +111,13 @@ I expect to race a lot less in the future years (perhaps, 2-3 races, and no less
 - **Travel**: I will continue to prioritize leisure travel in 2027. I plan to take an extra day off after every conference I attend to explore the city I visit (on my own dime, of course). I used to feel guilty doing so pre-tenure as I always had an overhang of work/research/teaching. I hope to feel less guilty taking time for myself in the future. 
 
   I also plan to travel to India to see my mom and dad very soon (hopefully, in the summer). 
+
+
+
+
+
+
+<!-- footnotes  -->
 
 
 [^littles-law]: After all, Little's Law states 
