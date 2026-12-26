@@ -1,0 +1,124 @@
+---
+title: "2026: My Year in Review"
+author: "Harish Guda"
+date: "2026-12-25"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+2026 has been a joyous year on so many counts, where I had some truly wonderful moments. On a professional level, it was a rewarding year: a few successes, and several learning experiences. On a personal level, I met incredible people and made great friends who had a deep impact on me. I built some new habits that I hope will stay with me for a long time. I am so excited to recap this year that I am writing this post ahead of New Year's Eve. 
+
+As in every year, I divide this post into three parts: 
+
+1. What went well in 2026? (*A lot*)
+2. What did not go well in 2026? (*A few things*)
+3. How can 2027 be better? (*In several ways, that I am excited about*)
+
+
+
+# What Went Well in 2026?
+
+## Work
+
+- **Research**: I had a few positives in my research in 2026: 
+
+  - My paper on **Algorithmic Pricing and Learning Interference** got a "Minor Revision" at a prominent journal. I am so excited to take this paper to completion. It was a project where I learnt so many new techniques in analyzing dynamic games of incomplete information, some nuanced analyses of linear equilibria in dynamic oligopolies, and just Bayesian games in general. 
+
+  - My paper on **Experimentation at Shein** was invited for presentation at the MSOM "SIG" Conference at Harvard (HBS) this year along with an invitation to revise the paper for submission to the journal. This paper borrows really cool methods in Gaussian Processes to model new product development involving learning spillovers. We were surprised to see that there was no analytical characterization of a relatively important optimization problem. 
+  
+    I am incredibly proud of a student coauthor who drove so much of the work in this paper. Besides, giving a talk at HBS -- an institution I deeply admire -- was a joy. 
+
+  - I resubmitted my paper on **Joint Manipulation and Pricing** to a prominent field journal after a fairly long process of revising an earlier version that aimed at simplifying the main analysis and exposition. 
+  
+  - I presented at several field conferences (POMS. MSOM, DSI, INFORMS), chaired a panel, and presented an invited talk, which I thoroughly enjoyed. I was also appointed as a Senior Editor at a field journal (my first editorial role). 
+  
+
+- **Teaching**: It was a fairly smooth year. I taught the elective on Operations Planning (SCM 551) to students in the MS in Business Analytics and the MBA programs, along with the core Operations and Supply Chain Management (SCM 502) to the FT-MBA students. 
+  
+  - I added some content to my earlier module on firm valuation based on inventory-related financial ratios. 
+  
+  - I encouraged my students to use Claude/ChatGPT for the week-long Operations-Finance simulation called Littlefield Technologies. My students built some really cool dashboards as decision-support systems. 
+
+- **Tenure Packet**: I submitted my tenure packet this summer! It was a joy to assemble my packet, as it gave me an opportunity to reflect on the work I did since I joined ASU (in 2019). 
+  - Crafting a 4-page narrative (the "Personal Statement") of all the work I did over the last 7+ years was a little tricky, but it proved to be a useful exercise. 
+
+- **New Methods Coursework**: I sat-in/audited one course in Fall '26 (Advanced Economic Theory: Information Design) that I thoroughly enjoyed. I learnt some new techniques and hope to apply them in my future work. 
+  
+## Personal 
+
+- **Running**: I hit several first's and PR's this year. I also ran my first marathon this year (at the Twin Cities marathon in Minneapolis, MN). I am grateful to all my running friends who shared many miles with me and my coach who helped me become a better runner. As of last night, I ran 1,675 miles YTD.[^claude-help]
+
+  
+    Claude (Personal Finance) also reminded me that I spent around $950 on race registrations (across 9 races) this year! 
+<center>
+![Race Registration Fees in 2026. I shouldn't race too often. ](/pictures/2026/race-registration-fee-26.jpeg){width=75%}
+</center>
+I expect to race a lot less in the future years (perhaps, 2-3 races, and no less than a HM).
+
+- **Yoga**: I enjoyed yoga so much this year. I find the confluence of Sanskrit, Hinduism, Yogic philosophy, movement, flexibility, and control of the mind (being "present") so fascinating. I hope yoga will be a part of my life for as long as I am alive! I am grateful to my teachers/gurus at BP who all had their unique approach to yoga and influence on me. 
+
+- **Travel**: I made traveling (and taking time for myself) a priority this year. Some of my favorite places that I visited this year are: 
+  - Flagstaff, AZ (too many trips during the summer for all the long runs at FR-171), 
+  - Reno, NV (POM; pretty Truckee Riverwalk), and
+  - Boston, MA (MSOM; beautiful River Charles and the HBS campus). 
+<center>
+![Flagstaff Long Runs with Josh and Siva](/pictures/2026/flagstaff-lr-2026.jpg){width=90%}
+</center>
+
+- **Personal Finance**: I became a homeowner -- a pretty big "adulting" move! It's been a joy creating and decorating a little space and calling it my own. 
+ 
+
+# What Did Not Go Well in 2026? 
+
+## Work
+
+- **Research**: A year without a publication is always a little challenging. Due to the fairly long flow times for publications (~2-3 years), and my intention to not work on multiple projects at a time, I should (rationally) expect there to be such lulls in my publication history.[^littles-law] I am certain I will get a publication out next year. 
+
+- **Teaching**: I was a little disappointed (in myself) to not create a new case-study for my core Operations & SCM course. Several recent incidents crossed my mind (e.g., estimating the cost of the recent FAA groundstop, the Strait of Hormuz disruption, etc.), but I failed to write something satisfactory. 
+
+- **Learning**: Somehow, I felt that there were so many courses/lectures/seminars that I missed out on. Some of them were poor planning on my part, and some of them were just unfortunate misses. I must be more diligent with my planning in the future.  
+
+
+## Personal
+
+- **Family**: I was unable to travel home this calendar year to see my mom and dad, which was incredibly disappointing (and truly frustrating). I miss my mom and dad so much, and I am so keen on traveling back home to see my mom and dad sometime early next year. 
+
+- **Injuries**: Numerous injuries affected my running routing this year. Several of these injuries occurred right after a race. I had a calf strain after the SLC HM, peroneal tendonitis after Big Pine, IT Band Syndrome after TCM, and Achilles tendonitis after Tucson. 
+
+  Having to pull out of the Mesa marathon <u>twice</u> (in a row) is disappointing. Strength training to prevent injuries still feels like a puzzle that I do not understand how to solve. 
+
+# How Can 2027 Be Better? 
+
+## Work
+
+- **Research**: My big target this year is to not start anything new until I have fully flushed out my pipeline of projects. Managing a portfolio of projects, each at a different point in its lifecycle, has not been easy. 
+
+  I have more clarity on my own preferences: what kinds of research questions, methods, analyses, papers, etc. make me happy. I need to *ruthlessly* prioritize the parts of my work that give me so much joy. Borrowing the words of my colleague, I need to *practice at the top of my license*. 
+
+- **Learning**: Dedicate more of my mornings to listen to lectures, seminars, and just spend on learning. I plan to wake up earlier in the mornings to actively allow for this to occur. 
+
+
+## Personal
+
+- **Strength**: I plan to do a little more strength training (tailored for my running needs). I plan to seek help from some of my more experienced running friends who are quite knowledgeable in this area. I realize the impact that taking off running due to injuries on my mental health and how running has been an anchor for my mental health. 
+
+- **Yoga**: One of my long-term objectives in life is to become a yoga instructor. I realize the long path towards becoming one. I am determined to work hard to improve myself.
+
+- **Nutrition**: I need to be more disciplined with meal-planning/prep, supplements, protein intake, probiotics, etc. to fit my vegan dietary preferences with my running/yoga schedule, and a busy work schedule.[^naughty-vegan] 
+
+- **Travel**: I will continue to prioritize leisure travel in 2027. I plan to take an extra day off after every conference I attend to explore the city I visit (on my own dime, of course). I used to feel guilty doing so pre-tenure as I always had an overhang of work/research/teaching. I hope to feel less guilty taking time for myself in the future. 
+
+  I also plan to travel to India to see my mom and dad very soon (hopefully, in the summer). 
+
+
+[^littles-law]: After all, Little's Law states 
+$$
+\text{Throughput} = \frac{\text{Inventory}}{\text{Flow Time}}. 
+$$
+With low inventory and high flow time, my throughput is going to be low!
+
+[^claude-help]: I also thoroughly enjoyed using Claude to plan so much of my training schedule. 
+
+[^naughty-vegan]: I am, what my friend refers to as, a *naughty vegan*: I occasionally eat Greek yogurt and whole milk. This happens in the midst of a training block when I start to feel quite weak. 
