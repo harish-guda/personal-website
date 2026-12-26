@@ -24,15 +24,15 @@ As in every year, I divide this post into three parts:
 
 - **Research**: I had a few positives in my research in 2026: 
 
-  - My paper on **Algorithmic Pricing and Learning Interference** got a "Minor Revision" at a prominent journal. It was a project where I learnt so many new techniques in analyzing dynamic games of incomplete information, some nuanced analyses of linear equilibria in dynamic oligopolies, and just Bayesian games in general. 
+  - My [paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6023254) on **Algorithmic Pricing and Learning Interference** got a "Minor Revision" at a prominent journal. It was a project where I learnt so many new techniques in analyzing dynamic games of incomplete information, some nuanced analyses of linear equilibria in dynamic oligopolies, and Bayesian games in general. 
 
-  - My paper on **Experimentation at Shein** was invited for presentation at the MSOM "SIG" Conference at Harvard (HBS) this year along with an invitation to revise the paper for submission to the journal. This paper borrows really cool methods in Gaussian Processes to model new product development involving learning spillovers. We were surprised to see that there was no analytical characterization of a relatively important optimization problem. 
+  - My [paper](https://harishguda.me/files/manuscripts/shein-experimentation.pdf) on **Experimentation at Shein** was invited for presentation at the MSOM "SIG" Conference at Harvard (HBS) this year along with an invitation to revise the paper for submission to the journal. This paper borrows really cool methods in Gaussian Processes to model new product development involving learning spillovers. We were surprised to see that there was no analytical characterization of a relatively important optimization problem. 
   
     I am incredibly proud of a student coauthor who drove so much of the work in this paper. Besides, giving a talk at HBS -- an institution I deeply admire -- was a joy. 
 
-  - I resubmitted my paper on **Joint Manipulation and Pricing** to a prominent field journal after a fairly long process of revising an earlier version that aimed at simplifying the main analysis and exposition. 
+  - I resubmitted my [paper](https://harishguda.me/files/manuscripts/competitive-pricing-manipulation.pdf) on **Joint Manipulation and Pricing** to a prominent field journal after a fairly long process of revising an earlier version that aimed at simplifying the main analysis and exposition. 
   
-  - I presented at several field conferences (POMS. MSOM, DSI, INFORMS), chaired a panel, and presented an invited talk, which I thoroughly enjoyed. I was also appointed as a Senior Editor at a field journal (my first editorial role). 
+  - I presented at several field conferences (POMS, MSOM, DSI, INFORMS), chaired a panel, and presented an invited talk, which I thoroughly enjoyed. I was also appointed as a Senior Editor at a field journal (my first editorial role). 
   
 
 - **Teaching**: It was a fairly smooth year. I taught the elective on Operations Planning (SCM 551) to students in the MS in Business Analytics and the MBA programs, along with the core Operations and Supply Chain Management (SCM 502) to the FT-MBA students. 
@@ -74,18 +74,18 @@ I expect to race a lot less in the future years (perhaps, 2-3 races, and no less
 
 ## Work
 
-- **Research**: A year without a publication is always a little challenging. Due to the fairly long flow times for publications (~2-3 years), and my intention to not work on multiple projects at a time, I should (rationally) expect there to be such lulls in my publication history.[^littles-law] I am certain I will get a publication out next year. 
+- **Research**: A year without a publication is always a little challenging. Due to the fairly long flow times for publications (~2-3 years), and my intent to not work on multiple projects at a time, I should (rationally) expect there to be such lulls in my publication history.[^littles-law] I am certain I will get a publication out next year. 
 
-- **Teaching**: I was a little disappointed (in myself) to not create a new case-study for my core Operations & SCM course. Several recent incidents crossed my mind (e.g., estimating the cost of the recent FAA groundstop, the Strait of Hormuz disruption, etc.), but I failed to write something satisfactory. 
+- **Teaching**: I was a little disappointed (in myself) to not create a new case-study for my core Operations & SCM course. Several recent incidents that deserved to be analyzed crossed my mind (e.g., estimating the cost of the recent FAA groundstop, the Strait of Hormuz disruption, etc.), but I failed to write something satisfactory. 
 
-- **Learning**: Somehow, I felt that there were so many courses/lectures/seminars that I missed attending this year. Some of them were poor planning on my part, and some of them were just unfortunate misses. I must be more diligent with my planning in the future.  
+- **Learning**: Somehow, I felt that there were so many courses/lectures/seminars that I missed attending this year. Some of them were poor planning on my part, and some of them were just unfortunate timing/misses. I must be more diligent with my planning in the future.  
 
 
 ## Personal
 
 - **Family**: I was unable to travel home this calendar year to see my mom and dad, which was incredibly disappointing (and truly frustrating). I miss my mom and dad so much, and I am so keen on traveling back home to see my mom and dad sometime early next year. 
 
-- **Injuries**: Numerous injuries affected my running routing this year. Several of these injuries occurred right after a race. I had a calf strain after the SLC HM, peroneal tendonitis after Big Pine, IT Band Syndrome after TCM, and Achilles tendonitis after Tucson. 
+- **Injuries**: Numerous injuries affected my running routine this year. Several of these injuries occurred right after a race. I had a calf strain after the SLC HM, peroneal tendonitis after Big Pine, IT Band Syndrome after TCM, and Achilles tendonitis after Tucson. 
 
   Having to pull out of the Mesa marathon <u>twice</u> (in a row) is disappointing. Strength training to prevent injuries still feels like a puzzle that I do not understand how to solve. 
 
@@ -95,20 +95,20 @@ I expect to race a lot less in the future years (perhaps, 2-3 races, and no less
 
 - **Research**: My big target this year is to not start anything new until I have fully flushed out my pipeline of projects. Managing a portfolio of projects, each at a different point in its lifecycle, has not been easy. 
 
-  I have a little more clarity on my own preferences: what kinds of research questions, methods, analyses, papers, etc. make me happy. I need to *ruthlessly* prioritize the parts of my work that give me so much joy. Borrowing the words of my colleague, I need to *practice at the top of my license*. 
+  I have a little more clarity on my own preferences: what kinds of research questions, methods, analyses, papers, etc. make me happy. I need to *ruthlessly* prioritize the parts of work that give me so much joy and delegate (or say no) to the rest. Borrowing the words of my colleague, I need to *practice at the top of my license*. 
 
 - **Learning**: Dedicate more of my mornings to listen to lectures, seminars, and just spend time on learning. I plan to wake up earlier in the mornings to actively accommodate these learning sessions. 
 
 
 ## Personal
 
-- **Strength**: I plan to do a little more strength training (tailored for my running needs). I plan to seek help from some of my more experienced running friends who are quite knowledgeable in this area. I realize the impact that taking off running due to injuries on my mental health and how running has been an anchor for my mental health. 
+- **Strength**: I plan to do a little more strength training (tailored for my running needs). I plan to seek help from my more-experienced running friends who are quite knowledgeable in this area. I realize the impact that injuries and taking time off running has on my mental health, and the extent to which running has been an anchor for my mental health. 
 
-- **Yoga**: One of my long-term objectives in life is to become a yoga instructor. I realize the long path towards becoming one. I am determined to work hard to improve myself.
+- **Yoga**: One of my long-term objectives in life is to become a yoga instructor. I realize the rather long path towards becoming one. I am determined to work hard to improve myself.
 
-- **Nutrition**: I need to be more disciplined with meal-planning/prep, supplements, protein intake, probiotics, etc. to fit my vegan dietary preferences with my running/yoga schedule, and a busy work schedule.[^naughty-vegan] 
+- **Nutrition**: I need to be more disciplined with meal-planning/prep, supplements, protein intake, probiotics, etc. to fit my vegan dietary preferences and complement my running/yoga routine, and a busy work schedule.[^naughty-vegan] 
 
-- **Travel**: I will continue to prioritize leisure travel in 2027. I plan to take an extra day off after every conference I attend to explore the city I visit (on my own dime, of course). I used to feel guilty doing so pre-tenure as I always had an overhang of work/research/teaching. I hope to feel less guilty taking time for myself in the future. 
+- **Travel**: I will continue to prioritize leisure travel in 2027. I plan to take an extra day off after every conference I attend to explore the city I visit (on my own dime, of course). I scheduled a destination marathon ([The Avenue of the Giants](https://theave.org/) in northern California) I used to feel guilty doing so pre-tenure as I always had an overhang of work/research/teaching. I hope to feel less guilty taking time for myself in the future. 
 
   I also plan to travel to India to see my mom and dad very soon (hopefully, in the summer). 
 
